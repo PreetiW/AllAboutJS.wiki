@@ -11,3 +11,5 @@ But JavaScript is bit different in this case. There is an organisation called Ec
 All the browsers then follow these rules and implement in these browser (Chrome, Safari, IE). [Ecma International's TC39](https://tc39.es/) is a group of JavaScript developers, implementers, academics, and more, collaborating with the community to maintain and evolve the definition of JavaScript. Every year they meet and discuss new features and what should be added to JavaScript and once they finalise they release the document and browsers has to implement new features.
 
 Initially the TC39 committee used to release the standards using naming ES5, ES6 but ES6 took alot of time and so they decided to change things and annually update the spec and use `Year` for naming like ES2015 (same as ES6), ES2016, ES2017. 
+
+Checkout [caniuse.com](https://caniuse.com/) to check if the browser has implemented the feature specified by EcmaScript and from which version it started supporting that feature!
