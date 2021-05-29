@@ -16,4 +16,41 @@ for (let step = 0; step < 5; step++) {
 }
 ```
 
-# 
+# do...while loop
+
+### Syntax
+```js
+do
+  statement
+while (condition);
+```
+
+
+
+### Example
+```js
+let i = 0;
+do {
+  i += 1;
+  console.log(i);
+} while (i < 5);
+```
+
+# while loop
+
+### Syntax
+```js
+while (condition)
+  statement
+```
+
+
+
+### Example
+```js
+let i = 0;
+while (i < 5) {
+  i += 1;
+  console.log(i);
+} 
+```
