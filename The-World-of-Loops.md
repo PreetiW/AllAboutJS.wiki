@@ -48,8 +48,6 @@ do
 while (condition);
 ```
 
-
-
 ### Example
 ```js
 let i = 0;
@@ -57,4 +55,19 @@ do {
   i += 1;
   console.log(i);
 } while (i < 5);
+```
+
+***
+
+# The Break Keyword
+* Use the break statement to terminate a loop, switch, or in conjunction with a labeled statement
+* When you use break without a label, it terminates the innermost enclosing while, do-while, for, or switch immediately and transfers control to the following statement
+
+### Example
+```js
+for (let i = 0; i < a.length; i++) {
+  if (a[i] === theValue) {
+    break;
+  }
+}
 ```
