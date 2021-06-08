@@ -95,3 +95,29 @@ for (const value of iterable) {
 ```
 
 for..of only works with interables hence to use it on objects we need to use Object.keys() or Object.values() methods on object which returns respective array.
+
+# The for..in loop
+The for...in statement iterates over all enumerable properties of an object that are keyed by strings (ignoring ones keyed by Symbols), including inherited enumerable properties.
+
+It is not recommended to use with array even though we can use it with array as array is object like data structure.
+
+### Syntax
+```js
+for (variable in object) {
+  statement
+}
+```
+
+### Example
+```js
+const object = { a: 1, b: 2, c: 3 };
+
+for (const property in object) {
+  console.log(`${property}: ${object[property]}`);
+}
+
+// expected output:
+// "a: 1"
+// "b: 2"
+// "c: 3"
+```
