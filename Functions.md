@@ -1,1 +1,14 @@
 # Functions in JS
+
+The function declaration (function statement) defines a function with the specified parameters.
+
+You can also define functions using the Function constructor and a function expression.
+
+
+Every JavaScript function is actually a Function object. This can be seen with the code (function(){}).constructor === Function, which returns true.
+
+```js
+function [name]([param1[, param2[, ..., paramN]]]) {
+   statements
+}
+```
