@@ -8,7 +8,11 @@ You can also define functions using the Function constructor and a function expr
 Every JavaScript function is actually a Function object. This can be seen with the code (function(){}).constructor === Function, which returns true.
 
 ```js
+// using 
 function [name]([param1[, param2[, ..., paramN]]]) {
    statements
 }
 ```
+
+As of ES2015, you can also use arrow functions
+
