@@ -71,3 +71,27 @@ for (let i = 0; i < a.length; i++) {
   }
 }
 ```
+
+# The for..of loop
+Used where we don't care about the index and code is easy to read
+
+### Syntax
+```js
+for (variable of iterable) {
+  statement
+}
+```
+
+### Example
+```js
+const iterable = [10, 20, 30];
+
+for (const value of iterable) {
+  console.log(value);
+}
+// 10
+// 20
+// 30
+```
+
+for..of only works with interables hence to use it on objects we need to use Object.keys() or Object.values() methods on object which returns respective array.
