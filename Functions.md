@@ -16,3 +16,6 @@ function [name]([param1[, param2[, ..., paramN]]]) {
 
 As of ES2015, you can also use arrow functions
 
+
+
+
