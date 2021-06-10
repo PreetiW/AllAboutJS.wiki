@@ -31,7 +31,7 @@ sum(1,2);
 or using the Function constructor 
 
 
-* As of ES2015, you can also use arrow functions
+As of ES2015, you can also use arrow functions
 
 
 # Higher Order Functions
