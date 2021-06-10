@@ -62,6 +62,19 @@ Hello Everyone
 
 * **function that return a function**
 
+```js
 
+function multiplyBy(num){
+  return function(input){
+       return input * num;
+  }
+}
+
+const double = multiplyBy(2);
+console.log(double(4));
+
+Output:
+8
+```
 
 
