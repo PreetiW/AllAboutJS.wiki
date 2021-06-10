@@ -2,6 +2,12 @@
 
 The function declaration (function statement) defines a function with the specified parameters.
 
+```js
+function helloWorld(){
+   console.log("Hello");
+}
+```
+
 You can also define functions using the Function constructor and a function expression.
 
 
