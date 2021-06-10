@@ -40,7 +40,8 @@ As of ES2015, you can also use arrow functions
 
 # Higher Order Functions
 Functions that operate with/on other functions are called higher order function
-* function that can accept other function as arguments
+
+* **function that can accept other function as arguments**
 
 ```js
 function callTwoTimes(func){
@@ -59,7 +60,7 @@ Hello Everyone
 Hello Everyone
 ```
 
-* function that return a function 
+* **function that return a function **
 
 
 
