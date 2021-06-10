@@ -38,5 +38,29 @@ function [name]([param1[, param2[, ..., paramN]]]) {
 As of ES2015, you can also use arrow functions
 
 
+# Higher Order Functions
+Functions that operate with/on other functions are called higher order function
+* function that can accept other function as arguments
+
+```js
+function callTwoTimes(func){
+ func();
+ func();
+}
+
+function greet(){
+ console.log("Hello Everyone");
+}
+
+callTwoTimes(greet);
+
+Output:
+Hello Everyone
+Hello everyone
+```
+
+* function that return a function 
+
+
 
 
