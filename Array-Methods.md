@@ -3,6 +3,7 @@
 These are methods are higher order functions (HOF) which accepts callback methods
 
 * forEach
+
 The forEach() method executes a provided function once for each array element.
 
 ```js
@@ -17,6 +18,7 @@ array1.forEach(element => console.log(element));
 ```
 
 * map
+
 The map() method creates a new array populated with the results of calling a provided function on every element in the calling array.
 
 ```js
@@ -30,6 +32,7 @@ console.log(map1);
 ```
 
 * find
+
 The find() method returns the value of the first element in the provided array that satisfies the provided testing function. If no values satisfy the testing function, undefined is returned.
 
 ```js
@@ -42,6 +45,7 @@ console.log(found);
 ```
 
 * filter
+
 The filter() method creates a new array with all elements that pass the test implemented by the provided function.
 
 ```js
