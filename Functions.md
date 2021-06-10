@@ -10,6 +10,17 @@ function helloWorld(){
 
 You can also define functions using the Function constructor and a function expression.
 
+```js
+// function expression
+
+// function without any name is called anonymous function
+const sum = function (a, b){
+   return a+b;
+}
+
+sum(1,2);
+```
+
 
 Every JavaScript function is actually a Function object. This can be seen with the code (function(){}).constructor === Function, which returns true.
 
