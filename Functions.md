@@ -1,5 +1,9 @@
 # Functions in JS
 
+### Functions in JS are objects 
+you can check by using console.dir(function_name)
+
+
 The function declaration (function statement) defines a function with the specified parameters.
 
 ```js
