@@ -79,8 +79,11 @@ Output:
 8
 ```
 
-## In-built HOF
+## Built-In HOF
 
-map, reduce, filter are some inbuilt array functions which are HOF, as they all accept functions as an argument
+* map, reduce, filter are some inbuilt array functions which are HOF, as they all accept functions as an argument
+* setTimeout is another example which accept functions and milliseconds as arg
 
+**Note:**
+When you don't need to reuse a function then use anonymous function. It is being used when we need to call function only at one place
 
