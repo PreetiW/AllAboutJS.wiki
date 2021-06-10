@@ -1,0 +1,35 @@
+# Variables
+
+Javascript is a loosely or dynamically typed language. It means while declaring a variable you don’t have to explicitly mention what type of data you are going to store. Javascript uses automatic type casting or type conversion to do so. It is smart enough to figure out what you have assigned to it and when you make changes it adapts accordingly. In most of the famous and older languages like java, c++ you have to specify what data type(Numbers, Strings, Float, etc) a variable will contain.
+
+A Variable is like a container for storing values like String, Number, Boolean, etc and complex data structure(Arrays, Objects) and even the entire function. 
+
+To declare a variable use let or var or const keyword before your variable name. When we declare a variable, it is stored in the memory by Javascript engine with the **default value of undefined **( if we don’t assign any value at the time of declaration)
+
+There are different types of data we can store in variables.
+```js
+String ===> var name = “jenny”
+Number ===> var age = 25
+Boolean ===> var isActive = true
+Array ===> var colors = [“blue”,”red”]
+Objects ===> var person = { name: “jenny”, age: 25 }
+Undefined
+Null
+```
+
+If you try to access the variable that doesn’t exist, you will get an error message.
+
+```js
+console.log(company) // Uncaught ReferenceError: company is not defined
+```
+
+|                                         |                     let                     |                     const                     |                                        var                                        |
+|-----------------------------------------|:-------------------------------------------:|:---------------------------------------------:|:---------------------------------------------------------------------------------:|
+| Usage                                   | variable which can change value             | constant, you cannot  update/change the value | variable which can change value                                                   |
+| Needs  Initialisation?                  | No, default undefined                       | Yes                                           | no, default undefined                                                             |
+| History                                 | introduced in  ES2015(ES6)                  | introduced in  ES2015(ES6)                    | When Javascript was created from very beginning, the only way to declare variable |
+| Scope                                   | block closest set of  curly braces {}       | block closest set of  curly braces {}         | function-scoped/  globally-scoped                                                 |
+| Redeclarion                             | cannot be redeclared  within the same scope | cannot be re-declared  in the same scope      | can be redeclared in the same scope will override the existing variable           |
+| hoisted (can access before declaration) | not hoisted                                 | not hoisted                                   | Yes                                                                               |
+
+
