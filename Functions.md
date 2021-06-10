@@ -65,6 +65,7 @@ Hello Everyone
 ```js
 
 function multiplyBy(num){
+  // returning anonymous function
   return function(input){
        return input * num;
   }
