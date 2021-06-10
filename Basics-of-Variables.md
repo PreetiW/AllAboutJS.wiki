@@ -4,7 +4,7 @@ Javascript is a loosely or dynamically typed language. It means while declaring 
 
 A Variable is like a container for storing values like String, Number, Boolean, etc and complex data structure(Arrays, Objects) and even the entire function. 
 
-To declare a variable use let or var or const keyword before your variable name. When we declare a variable, it is stored in the memory by Javascript engine with the **default value of undefined **( if we don’t assign any value at the time of declaration)
+To declare a variable use let or var or const keyword before your variable name. When we declare a variable, it is stored in the memory by Javascript engine with the **default value of undefined ** ( if we don’t assign any value at the time of declaration)
 
 There are different types of data we can store in variables.
 ```js
