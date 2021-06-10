@@ -56,7 +56,7 @@ callTwoTimes(greet);
 
 Output:
 Hello Everyone
-Hello everyone
+Hello Everyone
 ```
 
 * function that return a function 
