@@ -60,7 +60,7 @@ Hello Everyone
 Hello Everyone
 ```
 
-* **function that return a function **
+* **function that return a function**
 
 
 
