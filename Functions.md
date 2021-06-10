@@ -44,6 +44,7 @@ Functions that operate with/on other functions are called higher order function
 * **function that can accept other function as arguments**
 
 ```js
+// func here is a callback function, will be called sometime in future and callTwoTimes is higher order functions
 function callTwoTimes(func){
  func();
  func();
