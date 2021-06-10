@@ -33,6 +33,9 @@ or using the Function constructor
 
 As of ES2015, you can also use arrow functions which is compact syntax of traditional function expression
 
+* If we have one parameter we can skip paranthesis
+* If we have only one statement we can skip curly braces and return keyword
+
 ```js
 const materials = [
   'Hydrogen',
