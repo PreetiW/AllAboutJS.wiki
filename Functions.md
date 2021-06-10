@@ -3,6 +3,7 @@
 ### Functions in JS are objects 
 you can check by using console.dir(function_name)
 
+# Different ways of creating Functions
 
 The function declaration (function statement) defines a function with the specified parameters.
 
