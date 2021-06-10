@@ -1,6 +1,8 @@
 # Functions in JS
 
 ### Functions in JS are objects 
+Every JavaScript function is actually a Function object. This can be seen with the code (function(){}).constructor === Function, which returns true.
+
 you can check by using console.dir(function_name)
 
 # Different ways of creating Functions
@@ -13,7 +15,7 @@ function helloWorld(){
 }
 ```
 
-You can also define functions using the Function constructor and a function expression.
+You can also define functions using function expression.
 
 ```js
 // function expression
@@ -26,17 +28,10 @@ const sum = function (a, b){
 sum(1,2);
 ```
 
+or using the Function constructor 
 
-Every JavaScript function is actually a Function object. This can be seen with the code (function(){}).constructor === Function, which returns true.
 
-```js
-// using 
-function [name]([param1[, param2[, ..., paramN]]]) {
-   statements
-}
-```
-
-As of ES2015, you can also use arrow functions
+* As of ES2015, you can also use arrow functions
 
 
 # Higher Order Functions
