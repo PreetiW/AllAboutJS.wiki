@@ -79,4 +79,8 @@ Output:
 8
 ```
 
+## Inbuilt HOF
+
+map, reduce, filter are some inbuilt array functions which are HOF, as they all accept functions as an argument
+
 
