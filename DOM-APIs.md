@@ -48,5 +48,11 @@ A Web page is a document. This document can be either displayed in the browser w
 * remove()
 
 
+## DOM Events
+
+// what thing --> which event ==> what needs to be done
+
+* use `addEventListener` method to add event to any HTML element
+* we can add multiple event listeners to one element using `addEventListner`
 
 
