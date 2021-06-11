@@ -113,6 +113,7 @@ console.log(rest); // {c: 30, d: 40}
 ## Enhanced Object Literals 
 
 * short hand syntax
+
 If key and value variable is same then we can just use one name while creating object
 
 ```js
@@ -125,6 +126,7 @@ const person = {
 ```
 
 * computed properties
+
 Before, whenever we wanted use a variable name for object property we used to do like this:
 
 ```js
