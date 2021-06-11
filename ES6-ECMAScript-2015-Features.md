@@ -146,6 +146,23 @@ const person = {
 };
 ```
 
+* short hand function syntax inside object
+
+```js
+
+const math = {
+  add(a,b){
+       a+b;
+  }
+}
+
+math.add(2,3);
+// output:  5
+
+```
+
+
+
 
 
 
