@@ -7,6 +7,7 @@
 * Default parameters
 * Spread and rest syntax (...)
 * Destructuring assignment
+* Enhanced Object Literals 
 
 
 
@@ -108,6 +109,41 @@ console.log(a); // 10
 console.log(b); // 20
 console.log(rest); // {c: 30, d: 40}
 ```
+
+## Enhanced Object Literals 
+
+* short hand syntax
+If key and value variable is same then we can just use one name while creating object
+
+```js
+let name = "preeti";
+
+const person = {
+                 name
+               }
+
+```
+
+* computed properties
+Before, whenever we wanted use a variable name for object property we used to do like this:
+
+```js
+const name = "person_name";
+
+const person = {};
+person[name] = "preeti";
+```
+
+now we can directly use variables names inside the object 
+
+```js
+const name = "person_name";
+
+const person = {
+   [name]: "preeti"
+};
+```
+
 
 
 
