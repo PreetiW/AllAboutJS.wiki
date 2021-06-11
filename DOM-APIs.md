@@ -5,14 +5,48 @@ The Document Object Model (DOM) is a programming interface for HTML and XML docu
 
 A Web page is a document. This document can be either displayed in the browser window or as the HTML source. But it is the same document in both cases. The Document Object Model (DOM) represents that same document so it can be manipulated. The DOM is an object-oriented representation of the web page, which can be modified with a scripting language such as JavaScript.
 
-## Old methods to select the DOM elements
+## DOM Selection
+
+### Old methods 
 
 * getElementById
 * getElementsByTagName
 * getElementsByClassName
 
-## New methods to select DOM elements using CSS selectors
+### New methods - using CSS selectors
 
 * querySelector
 * querySelectorAll
+
+## DOM Manipulation
+
+### Properties
+
+* innerText - used most of the times
+* innerContent - selects everything even if its hidden or inside script
+* innerHTML - pass html content with tags inside string
+* value
+* parentElement
+* children
+* nextSibling
+* previousSibling
+
+### Methods
+
+* getAttributes() - to get the values of the properties
+* setAttributes() - to set the properties values
+* getComputedStyles() - which styles are actually getting applied to dom element
+* classList.add()
+* classList.remove()
+* classList.toggle()
+* createElement()
+* appendChild()
+* insertBefore()
+* append()
+* prepend()
+* removeChild()
+* remove()
+
+
+
 
