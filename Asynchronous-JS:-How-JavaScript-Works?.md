@@ -21,7 +21,7 @@ That's why even when you don't put anything in the App.js file and run it in the
 
 * Runs the code line by line 
 
-# Scope Chain
+## Scope Chain
 
 * Every outer reference in the execution context is link to its lexical env (where it was created). When we try to find a variable declared with `var` inside a function, if it can't find it there it will keep looking to its outer reference until it reaches global. This is called Scope Chain.
 
