@@ -78,6 +78,6 @@ Useful for detecting keyboard characters pressed in the input field or anywhere 
 
 on any form element if anything changes (ie user provides an input) this gets called. **For textbox it is always gets called**.
 
-* **Change Event **
+* **Change Event**
 
 Same as Input event but behave different for text input, **doesn't gets called until text input lose focus**.
