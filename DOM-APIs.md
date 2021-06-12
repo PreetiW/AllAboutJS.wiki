@@ -65,3 +65,12 @@ Useful for detecting keyboard characters pressed in the input field or anywhere 
 * KEYUP - When we release the key up for all chars
 * KEYPRESS - when key is pressed only when something is changing in the input field, but return is considered during keypress
 
+
+### Form Events
+
+* submit event is used to capture the form submission. 
+* By default the form will refresh the page after submission, to prevent this we need to call preventDefault() method in the form submission
+ 
+
+* Input Event: on any form element if anything changes (ie user provides an input) this gets called. **For textbox it is always gets called**.
+* Change Event: Same as Input event but behave different for text input, **doesn't gets called until text input lose focus**.
