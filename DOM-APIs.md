@@ -80,4 +80,4 @@ on any form element if anything changes (ie user provides an input) this gets ca
 
 * **Change Event**
 
-Same as Input event but behave different for text input, **doesn't gets called until text input lose focus**.
+Same as Input event but behave different for text input, **doesn't gets called until text input loose focus**.
