@@ -54,5 +54,14 @@ A Web page is a document. This document can be either displayed in the browser w
 
 * use `addEventListener` method to add event to any HTML element
 * we can add multiple event listeners to one element using `addEventListner`
+* It returns an event object which contains all the info about event
 
+
+### Key Events
+
+Useful for detecting keyboard characters pressed in the input field or anywhere in the page
+
+* KEYDOWN - when we press any key down for all chars
+* KEYUP - When we release the key up for all chars
+* KEYPRESS - when key is pressed only when something is changing in the input field, but return is considered during keypress
 
