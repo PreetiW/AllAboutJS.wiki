@@ -1,7 +1,14 @@
 # Execution Context
 
 * The JS engine reads our code line by line with help of syntax parsers and creates a execution context (Can be more than one) which is responsible for running our code and does bit of 
-* The base execution context is called Global Execution context which has
+
+* The base execution context is called Global (accessible anywhere, not inside any function) Execution context which has
+1. Global object - `window` object in case of browser, it will vary in node env but there is always a global object
+2. this keyword (which points to global object in this case)
+3. A link to the outer environment -  which will be null in case of global execution context
+4. You code which it needs to run
+
+That's why even when you don't put anything in the App.js file and run it in the browser, because we are running the Javascript file the execution context is created and we can access the `window` object in the browser console.
 
 
 
