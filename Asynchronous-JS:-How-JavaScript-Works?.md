@@ -11,6 +11,16 @@
 That's why even when you don't put anything in the App.js file and run it in the browser, because we are running the Javascript file the execution context is created and we can access the `window` object in the browser console.
 
 
+## To Create Execution Context JS does two steps
+
+1. Creation and Hoisting:
+
+* In this step the JS setup the memory for variables (declared with var) and functions. Hence when we execution code and try to access variable which is declared later it still works as variable is already present in the memory and we can also call function which is declared later in the code
+
+2. Code Execution
+
+* Runs the code line by line 
+
 
 # Call Stack
 
