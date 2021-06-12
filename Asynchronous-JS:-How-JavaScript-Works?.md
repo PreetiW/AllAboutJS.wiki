@@ -1,3 +1,10 @@
+# JS Engine consists of
+
+* Execution Context
+* Event Queue
+* Call Stack
+
+
 # Execution Context
 
 * The JS engine reads our code line by line with help of syntax parsers and creates a execution context (Can be more than one) which is responsible for running our code and does bit of 
@@ -26,7 +33,7 @@ That's why even when you don't put anything in the App.js file and run it in the
 * Every outer reference in the execution context is link to its lexical env (where it was created). When we try to find a variable declared with `var` inside a function, if it can't find it there it will keep looking to its outer reference until it reaches global. This is called Scope Chain.
 
 
-## Call Stack
+# Call Stack
 
 * It keeps information about which function is currently getting executed and what to call next
 * It is stack DS which keep adding functions as they gets called
@@ -39,6 +46,18 @@ Only does one thing at any particular time or nothing
 
 Then how we can handle things which takes time like API calls or save to Database?
 
+
+### The Browser consist of:
+
+* JS Engine
+* Rendering Engine
+* HTTP Request
+
+and JS Engine has hooks where it can talk to these and handover things to browser which it cannot handle by itself. The Browser then does the work and after finishing notifies JS Engine that I have finished and here is the callback method you need to execute along the with results. 
+
+The JS engine then executes the callback function and finish the operation
+
+Hence what happens inside the JS engine is synchronous while what happens inside the browser is asynchronous 
 
 
 
