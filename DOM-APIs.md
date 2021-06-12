@@ -71,7 +71,7 @@ Useful for detecting keyboard characters pressed in the input field or anywhere 
 * **submit event**
 
  is used to capture the form submission. 
-* By default the form will refresh the page after submission, to prevent this we need to call preventDefault() method in the form submission
+* By default the form will refresh the page after submission, to prevent this we need to call **preventDefault()** method in the form submission
  
 
 * **Input Event** 
