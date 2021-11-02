@@ -10,11 +10,11 @@ There are different types of data we can store in variables.
 ```js
 Primitives Types:
  
-String ===> var name = “jenny”
-Number ===> var age = 25
-Boolean ===> var isActive = true
-Array ===> var colors = [“blue”,”red”]
-Objects ===> var person = { name: “jenny”, age: 25 }
+String ===> let name = “jenny”
+Number ===> let age = 25
+Boolean ===> let isActive = true
+Array ===> const colors = [“blue”,”red”]
+Objects ===> let person = { name: “jenny”, age: 25 }
 Undefined
 Null
 ```
