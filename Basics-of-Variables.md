@@ -25,6 +25,12 @@ If you try to access the variable that doesn’t exist, you will get an error me
 console.log(company) // Uncaught ReferenceError: company is not defined
 ```
 
+NAN is a special value in JS - The global NaN property is a value representing Not-A-Number.
+
+```js
+0/0  //NAN
+```
+
 |                                         |                     let                     |                     const                     |                                        var                                        |
 |-----------------------------------------|:-------------------------------------------:|:---------------------------------------------:|:---------------------------------------------------------------------------------:|
 | Usage                                   | variable which can change value             | constant, you cannot  update/change the value | variable which can change value                                                   |
