@@ -58,6 +58,8 @@ total + 5; // total= 101, it won't change total value as we are not assigning to
 
 Variables in JavaScript can change type based on values assigned to them as JavaScript is a dynamically typed language. You can use `typeof` on a variable to know its type.
 
+If we want strict typing like other languages, we can achieve it by using [TypeScript](https://www.typescriptlang.org/) in our codebase
+
 for eg
 
 ```js
