@@ -8,6 +8,8 @@ To declare a variable use let or var or const keyword before your variable name.
 
 There are different types of data we can store in variables.
 ```js
+Primitives Types:
+ 
 String ===> var name = “jenny”
 Number ===> var age = 25
 Boolean ===> var isActive = true
