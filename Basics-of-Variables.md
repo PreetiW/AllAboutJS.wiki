@@ -10,7 +10,7 @@ There are different types of data we can store in variables.
 ```js
 Primitives Types:
  
-String ===> let name = “jenny”
+String ===> let name = “jenny”, strings are immutable in JavaScript i.e. we cannot update the individual characters
 Number ===> let age = 25
 Boolean ===> let isActive = true
 Array ===> const colors = [“blue”,”red”]
