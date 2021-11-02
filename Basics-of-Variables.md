@@ -54,3 +54,14 @@ total + 5; // total= 101, it won't change total value as we are not assigning to
 
 ```
 
+### Note
+
+Variables in JavaScript can change type based on values assigned to them as JavaScript is a dynamically typed language. You can use `typeof` on a variable to know its type.
+
+for eg
+
+```js
+let pi = 123; // typeof pi --> is a number
+pi = 'hello'; // typeof pi --> is a string
+```
+
