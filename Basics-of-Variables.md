@@ -25,10 +25,11 @@ If you try to access the variable that doesn’t exist, you will get an error me
 console.log(company) // Uncaught ReferenceError: company is not defined
 ```
 
-NAN is a special value in JS - The global NaN property is a value representing Not-A-Number.
+NaN is a special value in JS - The global NaN property is a value representing Not-A-Number.
 
 ```js
-0/0  //NAN
+0/0  // NaN
+5 + NaN // Nan
 ```
 
 |                                         |                     let                     |                     const                     |                                        var                                        |
