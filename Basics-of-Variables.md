@@ -26,10 +26,14 @@ console.log(company) // Uncaught ReferenceError: company is not defined
 ```
 
 NaN is a special value in JS - The global NaN property is a value representing Not-A-Number.
+The global property Infinity is a numeric value representing infinity.
 
 ```js
 0/0  // NaN
 5 + NaN // Nan
+1/0 // Infinity
+0
+-0 // it is a value in JS
 ```
 
 |                                         |                     let                     |                     const                     |                                        var                                        |
