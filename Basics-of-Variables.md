@@ -46,3 +46,11 @@ The global property Infinity is a numeric value representing infinity.
 | hoisted (can access before declaration) | not hoisted                                 | not hoisted                                   | Yes                                                                               |
 
 
+```js
+
+let total =  100;
+total++; // total= 101, increase the value and assign it to total
+total + 5; // total= 101, it won't change total value as we are not assigning to it
+
+```
+
