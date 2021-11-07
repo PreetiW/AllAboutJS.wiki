@@ -54,6 +54,16 @@ total + 5; // total= 101, it won't change total value as we are not assigning to
 
 ```
 
+### parseInt & parseFloat
+
+Use to parse strings into numbers
+
+```js
+parseInt('34.55') // 34
+parseFloat('25.22') // 25.22
+parseFloat('90 a1') // NaN
+```
+
 ### Note
 
 Variables in JavaScript can change type based on values assigned to them as JavaScript is a dynamically typed language. You can use `typeof` on a variable to know its type.
