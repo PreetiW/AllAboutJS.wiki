@@ -15,8 +15,8 @@ Number ===> let age = 25
 Boolean ===> let isActive = true
 Array ===> const colors = [“blue”,”red”]
 Objects ===> let person = { name: “jenny”, age: 25 }
-Undefined
-Null
+Undefined ===> JS engine sets the variable value to undefined if we declare the variable but don't initialise it. We never set it ourselves
+Null ===> When we want to explicitly specify the value of variable to be empty
 ```
 
 If you try to access the variable that doesn’t exist, you will get an error message.
