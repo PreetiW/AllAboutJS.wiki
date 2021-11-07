@@ -56,7 +56,7 @@ total + 5; // total= 101, it won't change total value as we are not assigning to
 
 ### parseInt & parseFloat
 
-Use to parse strings into numbers
+Use to parse strings into numbers, mostly used in handling form data as they are in form of string.
 
 ```js
 parseInt('34.55') // 34
