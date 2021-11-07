@@ -62,6 +62,7 @@ Use to parse strings into numbers
 parseInt('34.55') // 34
 parseFloat('25.22') // 25.22
 parseFloat('90 a1') // NaN
+parseInt('18cents') //18 - because if a strings starts with a number, it consider it as valid and goes until the valid number is there
 ```
 
 ### Note
