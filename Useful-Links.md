@@ -3,4 +3,4 @@
 * [Converting Object to an Array](https://www.samanthaming.com/tidbits/76-converting-object-to-array/)
 * [Rename & Destructure Variables in ES6](https://wesbos.com/destructuring-renaming)
 * [loop through objects keys and values in Javascript](https://flexiple.com/loop-through-object-javascript/)
-* [Optional Chaining](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining)
+* [Optional Chaining Operator ?.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining)
